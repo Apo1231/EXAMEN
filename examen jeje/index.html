@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EXAMEN">
+  <title>Gestor de Tareas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Gestor de Tareas</h1>
+      <nav aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#acerca">Acerca de</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="card">
+        <h2>Lista de Tareas</h2>
+        <div id="message" role="status" aria-live="polite" hidden></div>
+        <div id="tasks"></div>
+      </section>
+
+      <aside class="card">
+        <h2>Agregar nueva tarea</h2>
+        <form id="taskForm" novalidate>
+          <label for="title">Título *</label>
+          <input id="title" name="title" type="text" required minlength="2" maxlength="100">
+
+          <label for="dueDate">Fecha límite *</label>
+          <input id="dueDate" name="dueDate" type="date" required>
+
+          <label for="priority">Prioridad</label>
+          <select id="priority" name="priority">
+            <option value="baja">Baja</option>
+            <option value="media" selected>Media</option>
+            <option value="alta">Alta</option>
+          </select>
+
+          <div class="actions">
+            <button type="submit">Agregar</button>
+            <button type="reset">Limpiar</button>
+          </div>
+        </form>
+      </aside>
+    </main>
+
+    <footer id="acerca" class="card">
+      <p>Examen - Gestor de Tareas Personales</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

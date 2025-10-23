@@ -1,0 +1,48 @@
+Requisitos técnicos
+1. Estructura semántica (HTML5)
+
+seccion ya terminada
+
+2. Formulario HTML5
+
+Crea un formulario para agregar nuevas tareas que contenga los siguientes campos:
+
+Título de la tarea (required)
+
+
+Fecha límite (type="date", required)
+
+Prioridad (select con opciones: baja, media, alta)
+
+Aplica validaciones nativas de HTML5 (required, type, min, max) donde corresponda.
+
+3. Estilos (CSS)
+
+
+Aplica un esquema de colores coherente y legible.
+
+
+4. Lógica con JavaScript
+
+Usa getElementById, querySelector para acceder y modificar elementos del DOM.
+
+Implementa eventos con addEventListener para:
+
+Añadir una nueva tarea.
+
+Marcar una tarea como completada.
+
+
+Muestra un mensaje dinámico (por ejemplo, “¡Tarea añadida con éxito!”) cuando se agrega una tarea.
+
+5. Almacenamiento (Local Storage)
+
+Guarda la lista de tareas en Local Storage.
+
+Al recargar la página, las tareas guardadas deben mostrarse automáticamente.
+
+6. Accesibilidad y usabilidad
+
+Asegura que todas las etiquetas estén correctamente asociadas a sus campos (label for).
+
+Incluye descripciones claras y elementos accesibles (por ejemplo, texto alternativo en íconos o imágenes).
